@@ -1,4 +1,5 @@
 # Repositorio de Código: Detección Automática de Signos de Tuberculosis Pulmonar mediante Rayos X con YOLO
+Por: Felipe Arcila y Steven Oviedo
 ## Descripción del Proyecto
 Este repositorio contiene el código y los recursos necesarios para la ejecución de un modelo predictivo basado en la arquitectura YOLO. El sistema está diseñado para la localización automatizada de signos radiológicos asociados a la tuberculosis pulmonar en radiografías de tórax, funcionando como una herramienta de apoyo para el diagnóstico clínico.
 ## Bases de Datos Utilizadas y Referencias
